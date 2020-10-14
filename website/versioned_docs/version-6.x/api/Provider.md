@@ -1,9 +1,8 @@
 ---
-id: version-6.x-provider
+id: provider
 title: Provider
 sidebar_label: Provider
 hide_title: true
-original_id: provider
 ---
 
 # `Provider`

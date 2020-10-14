@@ -1,6 +1,5 @@
 ---
-id: version-7.1-static-typing
-original_id: static-typing
+id: static-typing
 title: Static Typing
 hide_title: true
 sidebar_label: Static Typing
